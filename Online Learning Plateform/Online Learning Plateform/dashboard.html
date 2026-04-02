@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — MindFlow</title>
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MindFlow</div>
+    <nav>
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="courses.html"><i class="fas fa-book"></i> Courses</a>
+      <a href="dashboard.html" class="active"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <div class="auth-buttons"></div>
+    </nav>
+  </header>
+
+  <main class="container-main dashboard-main">
+    <section class="dash-hero">
+      <h1>Welcome back, <span id="dashName">Learner</span></h1>
+      <p class="text-muted">Overview of your courses, progress, upcoming schedule, assignments and achievements.</p>
+    </section>
+
+    <section class="dash-grid">
+      <aside class="dash-left">
+        <div class="card small-card">
+          <h3>My Courses</h3>
+          <div id="myCourses" class="courses-list"></div>
+        </div>
+
+        <div class="card small-card">
+          <h3>Upcoming</h3>
+          <ul id="upcomingList" class="upcoming-list"></ul>
+        </div>
+      </aside>
+
+      <section class="dash-main">
+        <div class="card">
+          <h3>Progress</h3>
+          <div id="progressList" class="progress-list"></div>
+        </div>
+
+        <div class="card">
+          <h3>Schedule</h3>
+          <div id="schedule" class="schedule-list"></div>
+        </div>
+
+        <div class="card">
+          <h3>Assignments</h3>
+          <div id="assignments" class="assignments-list"></div>
+        </div>
+
+        <div class="card">
+          <h3>Achievements</h3>
+          <div id="achievements" class="achievements-list"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-main footer-inner">
+      <div class="footer-left">&copy; <span id="copyYear"></span> MindFlow</div>
+      <nav class="footer-links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script>document.getElementById('copyYear').textContent = new Date().getFullYear();</script>
+</body>
+</html>

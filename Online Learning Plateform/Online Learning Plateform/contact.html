@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Online Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="auth.css">
+    <link rel="stylesheet" href="pages-enhanced.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">MindFlow</div>
+        <nav>
+            <a href="index.html"><b>Home</b></a>
+            <a href="courses.html"><b>Courses</b></a>
+            <a href="dashboard.html"><b>Dashboard</b></a>
+            <a href="about.html"><b>About Us</b></a>
+            <a href="contact.html" class="active"><b>Contact</b></a>
+            <a href="#login" id="loginBtn"><b>Login</b></a>
+        </nav>
+    </header>
+
+    <section class="contact-section">
+        <div class="contact-hero">
+            <h1>Contact Us</h1>
+            <p>We're here to help! Reach out to us with any questions or concerns.</p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <div class="info-item">
+                    <span>📍</span>
+                    <div>
+                        <h3>Address</h3>
+                        <p>Abhi Adyan, Atrauli Aligarh(Uttar-Pradesh) 202280</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span>📧</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>ab3kmotivation@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <span>📞</span>
+                    <div>
+                        <h3>Phone</h3>
+                        <p>+91 9720442030</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send us a Message</h2>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+    <script src="auth.js"></script>
+</body>
+</html>

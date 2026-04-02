@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Learning Platform</title>
+  <link rel="stylesheet" href="pages.css">
+  <link rel="stylesheet" href="auth.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MindFlow</div>
+    <nav>
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <a href="courses.html"><i class="fas fa-graduation-cap"></i> Courses</a>
+      <a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+      <a href="about.html"><i class="fas fa-info-circle"></i> About</a>
+      <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+      <div class="auth-buttons">
+        <button id="loginBtn" class="auth-btn login"><i class="fas fa-sign-in-alt"></i> Login</button>
+        <button id="signupBtn" class="auth-btn signup"><i class="fas fa-user-plus"></i> Sign up</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Login Modal (added) -->
+  <div id="loginModal" class="modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="close" data-modal="loginModal" aria-label="Close">&times;</button>
+      <h3>Login</h3>
+      <form id="loginForm" class="p-2">
+        <div class="form-group">
+          <label for="loginEmail">Email</label>
+          <input id="loginEmail" type="email" required />
+        </div>
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <input id="loginPassword" type="password" required />
+        </div>
+        <div class="d-flex gap-2">
+          <button type="submit" class="btn btn-primary">Login</button>
+          <button type="button" class="btn btn-light" data-modal="loginModal">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Signup Modal (added) -->
+  <div id="signupModal" class="modal" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="close" data-modal="signupModal" aria-label="Close">&times;</button>
+      <h3>Create account</h3>
+      <form id="signupForm" class="p-2">
+        <div class="form-group">
+          <label for="signupName">Name</label>
+          <input id="signupName" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="signupEmail">Email</label>
+          <input id="signupEmail" type="email" required />
+        </div>
+        <div class="form-group">
+          <label for="signupPassword">Password</label>
+          <input id="signupPassword" type="password" required />
+        </div>
+        <div class="form-group">
+          <label for="confirmPassword">Confirm password</label>
+          <input id="confirmPassword" type="password" required />
+        </div>
+        <div class="d-flex gap-2">
+          <button type="submit" class="btn btn-primary">Create</button>
+          <button type="button" class="btn btn-light" data-modal="signupModal">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <main>
+    <!-- ...Hero.... -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1> Unlock Your Potential<br>Learn Anything , Anytime</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Search For Courses..." class="search-input">
+                <i class="fas fa-search search-icon"></i>
+                <button id="searchBtn"><i class="fas fa-compass"></i> Explore Courses</button>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="Pictures/a1.png" alt="Learning Illustration">
+        </div>
+    </section>
+    <!-- ...Latest Courses.. -->
+    <div>
+        <h2 class="course-options">Latest Courses</h2>
+    </div>
+    <section class="latest-courses">
+        <div class="hero-img">
+            <img src="Pictures/a1.png" alt="Learning Illustration">
+        </div>
+        <div class="card">
+            <i class="fas fa-book-open fa-3x"></i>
+            <p><b><a href="Latest Course/notes.html">Study Notes</a></b></p>
+        </div>
+        <div class="card">
+            <i class="fas fa-file-pdf fa-3x"></i>
+            <p><b><a href="Latest Course/pdf.html">PDF</a></b></p>
+        </div>
+        <div class="card">
+            <i class="fas fa-file-alt fa-3x"></i>
+            <p><b><a href="Latest Course/hand.html">Handouts</a></b></p>
+        </div>
+        <div class="card">
+            <i class="fas fa-play-circle fa-3x"></i>
+            <p><b><a href="Latest Course/video.html">Video Lectures</a></b></p>
+        </div>
+        <div class="card">
+            <i class="fas fa-question-circle fa-3x"></i>
+            <p><b><a href="Latest Course/quiz.html">Quizzes</a></b></p>
+    </section>
+
+    <!-- Video Lectures Section -->
+    <div class="content-section">
+        <h2>Featured Video Lectures</h2>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-player">
+                    <iframe width="100%" height="100%"
+                        src="https://www.youtube.com/embed/2AWgd1q2JFE?si=alzcVYctAkRbWJo_"
+                        title="Polynomials full video in Hindi" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Two variables in one Equation</h3>
+                    <p>Complete Two variables in one equation from ABHI ADHYAN</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-clock"></i> Full Course</span>
+                        <span><i class="fas fa-graduation-cap"></i> Advanced</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-player">
+                    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/nnM-Iu8qGIQ"
+                        title="Real Number full video in Hindi" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="video-info">
+                    <h3>Real Number</h3>
+                    <p>Complete Real Numbers from ABHI ADHYAN</p>
+                    <div class="video-meta">
+                        <span><i class="fas fa-clock"></i> Full Course</span>
+                        <span><i class="fas fa-graduation-cap"></i> Beginner to Advanced</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+    <div class="footer-container">
+
+        <!-- Logo + Address -->
+        <div class="footer-section">
+            <h2 class="footer-logo">MindFlow</h2>
+            <p class="footer-text">
+                MindFlow Edu Solutions Pvt. Ltd.<br>
+                Atrauli-Aligarh Uttar Pradesh<br>
+                India – 202280
+            </p>
+            <p class="footer-text">
+                support@mindflow.com<br>
+                Toll Free: 1800 xxx x67<br>
+                Office Hours: 10 AM to 7 PM (Mon–Sun)
+            </p>
+        </div>
+
+        <!-- Company Links -->
+        <div class="footer-section">
+            <h3>Company</h3>
+            <ul>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Teach with Us</a></li>
+                <li><a href="#">Media</a></li>
+                <li><a href="#">Sitemap</a></li>
+            </ul>
+        </div>
+
+        <!-- Products -->
+        <div class="footer-section">
+            <h3>Products</h3>
+            <ul>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Live Classes</a></li>
+                <li><a href="#">Notes & PDFs</a></li>
+                <li><a href="#">Practice Questions</a></li>
+                <li><a href="#">Exam Preparation</a></li>
+            </ul>
+        </div>
+
+        <!-- Apps & Social -->
+        <div class="footer-section">
+            <h3>Our App</h3>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Available_on_the_App_Store_%28black%29_SVG.svg" class="store-img">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" class="store-img">
+
+            <h3>Follow us</h3>
+            <div class="social-icons">
+                <span>🌐</span>
+                <span>🐦</span>
+                <span>📘</span>
+                <span>📸</span>
+                <span>▶️</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        Copyright © 2024 MindFlow Edu Solutions Pvt. Ltd. All rights reserved.
+    </div>
+</footer>
+  </main>
+
+  <script type="module" src="js/api.js"></script>
+  <script type="module" src="js/auth.js"></script>
+  <script type="module" src="js/courses.js"></script>
+  <script src="js/app.js"></script>
+  <script src="notes.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
